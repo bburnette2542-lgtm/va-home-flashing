@@ -69,6 +69,15 @@ export function AppShell() {
 
       <footer className="no-print border-t border-border px-4 py-6 text-center font-mono text-xs text-subtle md:px-6">
         Design-intent flashing set · not for construction without design-team review
+        <span className="mx-2">·</span>
+        <a
+          href="https://github.com/bburnette2542-lgtm/va-home-flashing"
+          className="text-ink underline-offset-2 hover:underline"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub for the crew
+        </a>
       </footer>
     </div>
   );
