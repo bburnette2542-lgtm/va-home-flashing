@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ebe4d6;
+  --color-surface: #f4eee2;
+  --color-paper: #fbf6ec;
+  --color-ink: #1b1814;
+  --color-muted: #5e574e;
+  --color-subtle: #8a8276;
+  --color-border: #d2c8b6;
+  --color-border-strong: #b7ab96;
+  --color-accent: #243546;
+  --color-accent-fg: #f7f1e6;
+  --color-mark: #8f2f24;
+  --color-ok: #2f5d3a;
+
+  --color-mat-gyp: #e7e0d2;
+  --color-mat-stud: #c9bba4;
+  --color-mat-dens: #b7a3c4;
+  --color-mat-awb: #d2a36a;
+  --color-mat-iso: #d9b84a;
+  --color-mat-brick: #a0563e;
+  --color-mat-mortar: #c4b49a;
+  --color-mat-flash: #7f92a6;
+  --color-mat-window: #e6e8ea;
+  --color-mat-siding: #7a6248;
+  --color-mat-girt: #4e5d6a;
+  --color-mat-trim: #d8c7a6;
+  --color-mat-seal: #b42318;
+  --color-mat-foam: #c9d6c4;
+
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Source Sans 3", "Source Sans Pro", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+
+  --shadow-sheet: 0 1px 0 rgb(27 24 20 / 0.04), 0 18px 40px -24px rgb(27 24 20 / 0.28);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .print-break {
+    break-before: page;
+  }
+}
